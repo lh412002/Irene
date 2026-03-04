@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warm Hello World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="lang-switch">
+            <button onclick="setLanguage('en')">🇺🇸 EN</button>
+            <button onclick="setLanguage('zh')">🇹🇼 繁中</button>
+            <button onclick="setLanguage('ja')">🇯🇵 日本語</button>
+            <button onclick="setLanguage('fr')">🇫🇷 FR</button>
+        </div>
+
+        <div class="content">
+            <div id="clock" class="clock">00:00:00</div>
+            
+            <h1 id="greeting">Hello, World!</h1>
+            
+            <p id="quote" class="quote">
+                Loading warm thoughts...
+            </p>
+
+            <button id="speakBtn" class="action-btn">
+                <span class="icon">🔊</span> <span id="btnText">Say Hello</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
